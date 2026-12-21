@@ -1,4 +1,4 @@
-# Cross-dataset otoscopic image classification with attention-enhanced knowledge distillation
+# Bidirectional cross-dataset evaluation of lightweight otoscopic image classification using attention-enhanced knowledge distillation
 
 This repository supports the study by Md. Mahfuz Hossain, A.B.M. Kabir Hossain, Partha Pratim Debnath, Md. Arafat Hossain and Mursheda Nusrat Della, Department of Information and Communication Engineering, BAUET.
 
